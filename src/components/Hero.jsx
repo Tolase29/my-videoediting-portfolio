@@ -4,7 +4,7 @@ import { ArrowRight, Play } from 'lucide-react';
 
 const Hero = () => {
   return (
-    <section style={{
+    <section className="hero-section" style={{
       minHeight: '100vh',
       display: 'flex',
       alignItems: 'center',
@@ -37,6 +37,7 @@ const Hero = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
+            className="hero-badge"
             style={{
               display: 'inline-block',
               padding: '0.5rem 1rem',
@@ -60,7 +61,7 @@ const Hero = () => {
             Crafting <span className="text-gradient">Dynamic</span> Content That Captivates
           </h1>
           
-          <p style={{
+          <p className="hero-subtitle" style={{
             fontSize: '1.25rem',
             color: 'var(--text-secondary)',
             marginBottom: '3rem',
@@ -80,6 +81,32 @@ const Hero = () => {
           </div>
         </motion.div>
       </div>
+      <style>{`
+        @media (max-width: 768px) {
+          .hero-section {
+            min-height: auto !important;
+            padding-top: 100px !important;
+            padding-bottom: 3rem !important;
+          }
+          .hero-badge {
+            margin-bottom: 1rem !important;
+            font-size: 0.75rem !important;
+            padding: 0.4rem 0.8rem !important;
+          }
+          .hero-section h1 {
+            font-size: clamp(1.75rem, 7vw, 2.5rem) !important;
+            margin-bottom: 1rem !important;
+          }
+          .hero-subtitle {
+            font-size: 1rem !important;
+            margin: 0 auto 1.5rem auto !important;
+          }
+          .hero-section .btn {
+            padding: 0.65rem 1.25rem !important;
+            font-size: 0.875rem !important;
+          }
+        }
+      `}</style>
     </section>
   );
 };

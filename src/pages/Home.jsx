@@ -13,7 +13,7 @@ const Home = () => {
     <div>
       <Hero />
       
-      <section style={{ padding: '6rem 0' }}>
+      <section className="featured-section" style={{ padding: '6rem 0' }}>
         <div className="container">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '3rem' }}>
             <div>
@@ -37,7 +37,7 @@ const Home = () => {
         </div>
       </section>
 
-      <section style={{ padding: '6rem 0', background: 'var(--glass-bg)', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)' }}>
+      <section className="cta-section" style={{ padding: '6rem 0', background: 'var(--glass-bg)', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)' }}>
         <div className="container" style={{ textAlign: 'center', maxWidth: '800px' }}>
           <motion.div
             initial={{ opacity: 0, y: 20 }}

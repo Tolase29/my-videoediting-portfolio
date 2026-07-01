@@ -13,7 +13,7 @@ const Portfolio = () => {
     : projects.filter(p => p.category === filter);
 
   return (
-    <div style={{ paddingTop: '120px', paddingBottom: '6rem', minHeight: '100vh' }}>
+    <div className="portfolio-page" style={{ paddingTop: '120px', paddingBottom: '6rem', minHeight: '100vh' }}>
       <div className="container">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -48,6 +48,7 @@ const Portfolio = () => {
         {/* Grid */}
         <motion.div 
           layout
+          className="project-grid"
           style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))',

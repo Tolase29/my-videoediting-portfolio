@@ -32,7 +32,7 @@ const Contact = () => {
   };
 
   return (
-    <div style={{ paddingTop: '120px', paddingBottom: '6rem', minHeight: '100vh' }}>
+    <div className="contact-page" style={{ paddingTop: '120px', paddingBottom: '6rem', minHeight: '100vh' }}>
       <div className="container">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

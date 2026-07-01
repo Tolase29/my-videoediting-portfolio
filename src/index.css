@@ -100,3 +100,54 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0 auto;
   padding: 0 2rem;
 }
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  /* Reduce section spacing */
+  .featured-section,
+  .cta-section {
+    padding: 3rem 0 !important;
+  }
+
+  .featured-section h2,
+  .cta-section h2 {
+    font-size: 1.75rem !important;
+  }
+
+  .cta-section p {
+    font-size: 0.95rem !important;
+  }
+
+  /* Portfolio & Contact page header spacing */
+  .portfolio-page,
+  .contact-page {
+    padding-top: 90px !important;
+  }
+
+  .portfolio-page h1,
+  .contact-page h1 {
+    font-size: 2.25rem !important;
+  }
+
+  /* Project grid */
+  .project-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  /* Buttons */
+  .btn {
+    padding: 0.65rem 1.25rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 0.75rem;
+  }
+}

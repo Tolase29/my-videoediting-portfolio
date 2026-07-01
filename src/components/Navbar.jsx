@@ -37,7 +37,7 @@ const Navbar = () => {
           right: 0,
           zIndex: 50,
           transition: 'all 0.3s ease',
-          padding: scrolled ? '1rem 0' : '1.5rem 0',
+          padding: scrolled ? '0.75rem 0' : '1rem 0',
           borderBottom: scrolled ? '1px solid var(--glass-border)' : '1px solid transparent',
           backgroundColor: scrolled ? 'var(--glass-bg)' : 'transparent',
           backdropFilter: scrolled ? 'blur(12px)' : 'none'
@@ -130,6 +130,14 @@ const Navbar = () => {
           }
           .mobile-toggle {
             display: none;
+          }
+        }
+        @media (max-width: 768px) {
+          header .container {
+            padding: 0 1rem !important;
+          }
+          header .container a {
+            font-size: 1rem !important;
           }
         }
       `}</style>
